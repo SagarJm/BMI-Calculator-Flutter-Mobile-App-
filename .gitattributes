@@ -1,11 +1,15 @@
-# Force GitHub to recognize Flutter/Dart code
+# Force Dart for Flutter project
 *.dart linguist-detectable=true
 *.dart linguist-language=Dart
 
-# Ignore platform code from stats
-android/* linguist-vendored
-ios/* linguist-vendored
-macos/* linguist-vendored
-linux/* linguist-vendored
-windows/* linguist-vendored
-web/* linguist-vendored
+# Ignore platform-specific boilerplate from stats
+android/** linguist-vendored
+ios/** linguist-vendored
+macos/** linguist-vendored
+linux/** linguist-vendored
+windows/** linguist-vendored
+web/** linguist-vendored
+
+# Ignore generated files
+**/generated/** linguist-vendored
+**/*.g.dart linguist-vendored
