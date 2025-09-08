@@ -1,0 +1,11 @@
+# Force GitHub to recognize Flutter/Dart code
+*.dart linguist-detectable=true
+*.dart linguist-language=Dart
+
+# Ignore platform code from stats
+android/* linguist-vendored
+ios/* linguist-vendored
+macos/* linguist-vendored
+linux/* linguist-vendored
+windows/* linguist-vendored
+web/* linguist-vendored
